@@ -324,19 +324,10 @@ tit{
 	}
 }
 
-/* Me page: editorial lead, first-person prose, interest chips, contact line. */
+/* Me page: uniform bio paragraphs, interest chips, and a contact line. */
 .post__content.me {
 	max-width: 72rem;
 	padding-top: 0.4rem;
-}
-
-.post__content .me-lead {
-	margin: 0 0 2.2rem;
-	padding: 0.15rem 0 0.15rem 1.5rem;
-	border-left: 2px solid #c5c5c5;
-	color: rgb(40, 40, 40);
-	font-size: 1.85rem;
-	line-height: 1.65;
 }
 
 .post__content .me-prose p {
@@ -355,7 +346,7 @@ tit{
 	font-weight: 600;
 }
 
-.theme--light .post__content .me-lead a,
+.theme--light .post__content .me-prose a,
 .theme--light .post__content .me-contact a {
 	color: rgb(35, 35, 35);
 	text-decoration: underline;
@@ -363,7 +354,7 @@ tit{
 	text-decoration-thickness: 0.05em;
 }
 
-.theme--light .post__content .me-lead a:hover,
+.theme--light .post__content .me-prose a:hover,
 .theme--light .post__content .me-contact a:hover {
 	color: #6086b4;
 }
@@ -420,18 +411,13 @@ tit{
 	margin: 0 0.65rem 0 0;
 }
 
-.theme--light .post__content .me-lead a:focus-visible,
+.theme--light .post__content .me-prose a:focus-visible,
 .theme--light .post__content .me-contact a:focus-visible {
 	outline: 2px solid #bdbdbd;
 	outline-offset: 2px;
 }
 
 @media screen and (max-width: 720px) {
-	.post__content .me-lead {
-		font-size: 1.7rem;
-		padding-left: 1.2rem;
-	}
-
 	.post__content .me-prose p {
 		font-size: 1.55rem;
 	}
