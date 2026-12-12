@@ -323,3 +323,102 @@ tit{
 		box-shadow: inset 3px 0 0 #bdbdbd;
 	}
 }
+
+/* Me page: uniform bio paragraphs, interest chips, and a contact line. */
+.post__content.me {
+	max-width: 72rem;
+	padding-top: 0.4rem;
+}
+
+.post__content .me-prose p {
+	margin: 0 0 1.5rem;
+	color: rgb(70, 70, 70);
+	font-size: 1.6rem;
+	line-height: 1.85;
+}
+
+.post__content .me-prose p:last-child {
+	margin-bottom: 0;
+}
+
+.post__content .me-prose strong {
+	color: rgb(32, 32, 32);
+	font-weight: 600;
+}
+
+.theme--light .post__content .me-prose a,
+.theme--light .post__content .me-contact a {
+	color: rgb(35, 35, 35);
+	text-decoration: underline;
+	text-underline-offset: 0.16em;
+	text-decoration-thickness: 0.05em;
+}
+
+.theme--light .post__content .me-prose a:hover,
+.theme--light .post__content .me-contact a:hover {
+	color: #6086b4;
+}
+
+.post__content hr.me-rule {
+	margin: 2.4rem 0 1.8rem;
+	border: 0;
+	border-top: 1px solid #e4e4e4;
+}
+
+.post__content .me-interests {
+	margin: 0 0 1.5rem;
+}
+
+.post__content .me-kicker {
+	display: block;
+	margin: 0 0 0.85rem;
+	color: rgb(110, 110, 110);
+	font-size: 1.35rem;
+	font-weight: 600;
+	letter-spacing: 0.03em;
+	line-height: 1.4;
+}
+
+.post__content .me-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.7rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.post__content .me-chips li {
+	display: inline-block;
+	padding: 0.4rem 0.9rem;
+	color: rgb(70, 70, 70);
+	font-size: 1.35rem;
+	line-height: 1.35;
+	background: #f7f7f7;
+	border: 1px solid #e4e4e4;
+	border-radius: 999px;
+}
+
+.post__content .me-contact {
+	margin: 0;
+	color: rgb(70, 70, 70);
+	font-size: 1.5rem;
+	line-height: 1.6;
+}
+
+.post__content .me-contact .me-kicker {
+	display: inline;
+	margin: 0 0.65rem 0 0;
+}
+
+.theme--light .post__content .me-prose a:focus-visible,
+.theme--light .post__content .me-contact a:focus-visible {
+	outline: 2px solid #bdbdbd;
+	outline-offset: 2px;
+}
+
+@media screen and (max-width: 720px) {
+	.post__content .me-prose p {
+		font-size: 1.55rem;
+	}
+}
