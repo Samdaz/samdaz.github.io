@@ -324,88 +324,68 @@ tit{
 	}
 }
 
-/* Me page: intro, focus cards, interest chips, and quick links.
-   Surfaces match the publications tables: thin #e4e4e4 borders,
-   a soft #fcfcfc–#fafafa fill, and the same neutral type. */
+/* Me page: editorial lead, first-person prose, interest chips, contact line. */
 .post__content.me {
-	padding-top: 0.2rem;
-}
-
-.post__content .me-intro {
-	margin: 0 0 2.2rem;
-	padding-bottom: 1.7rem;
-	border-bottom: 1px solid #e4e4e4;
-}
-
-.post__content .me-intro h2 {
-	margin: 0 0 0.9rem;
-	color: rgb(35, 35, 35);
-	font-size: 2.6rem;
-	font-weight: 600;
-	letter-spacing: 0.01em;
-	line-height: 1.2;
+	max-width: 72rem;
+	padding-top: 0.4rem;
 }
 
 .post__content .me-lead {
-	margin: 0;
-	max-width: 68rem;
-	color: rgb(70, 70, 70);
-	font-size: 1.65rem;
-	line-height: 1.7;
+	margin: 0 0 2.2rem;
+	padding: 0.15rem 0 0.15rem 1.5rem;
+	border-left: 2px solid #c5c5c5;
+	color: rgb(40, 40, 40);
+	font-size: 1.85rem;
+	line-height: 1.65;
 }
 
-.post__content .me-role {
-	color: rgb(35, 35, 35);
+.post__content .me-prose p {
+	margin: 0 0 1.5rem;
+	color: rgb(70, 70, 70);
+	font-size: 1.6rem;
+	line-height: 1.85;
+}
+
+.post__content .me-prose p:last-child {
+	margin-bottom: 0;
+}
+
+.post__content .me-prose strong {
+	color: rgb(32, 32, 32);
 	font-weight: 600;
 }
 
-.theme--light .post__content .me-lead a {
+.theme--light .post__content .me-lead a,
+.theme--light .post__content .me-contact a {
 	color: rgb(35, 35, 35);
 	text-decoration: underline;
 	text-underline-offset: 0.16em;
 	text-decoration-thickness: 0.05em;
 }
 
-.theme--light .post__content .me-lead a:hover {
+.theme--light .post__content .me-lead a:hover,
+.theme--light .post__content .me-contact a:hover {
 	color: #6086b4;
 }
 
-.post__content .me-cards {
-	display: grid;
-	grid-template-columns: 1fr;
-	gap: 1.4rem;
-	margin: 0 0 2.2rem;
-}
-
-.post__content .me-card {
-	min-width: 0;
-	margin: 0;
-	padding: 1.6rem 1.7rem 1.7rem;
-	background: linear-gradient(180deg, #fcfcfc 0%, #fafafa 100%);
-	border: 1px solid #e4e4e4;
-	border-radius: 8px;
-}
-
-.post__content .me-card h3,
-.post__content .me-interests h3 {
-	margin: 0 0 0.85rem;
-	color: rgb(90, 90, 90);
-	font-size: 1.3rem;
-	font-weight: 600;
-	letter-spacing: 0.06em;
-	line-height: 1.3;
-	text-transform: uppercase;
-}
-
-.post__content .me-card p {
-	margin: 0;
-	color: rgb(70, 70, 70);
-	font-size: 1.6rem;
-	line-height: 1.7;
+.post__content hr.me-rule {
+	margin: 2.4rem 0 1.8rem;
+	border: 0;
+	border-top: 1px solid #e4e4e4;
 }
 
 .post__content .me-interests {
-	margin: 0 0 2rem;
+	margin: 0 0 1.5rem;
+}
+
+.post__content .me-kicker {
+	display: block;
+	margin: 0 0 0.85rem;
+	color: rgb(110, 110, 110);
+	font-size: 1.35rem;
+	font-weight: 600;
+	letter-spacing: 0.03em;
+	line-height: 1.4;
 }
 
 .post__content .me-chips {
@@ -419,69 +399,40 @@ tit{
 
 .post__content .me-chips li {
 	display: inline-block;
-	padding: 0.45rem 0.95rem;
+	padding: 0.4rem 0.9rem;
 	color: rgb(70, 70, 70);
 	font-size: 1.35rem;
 	line-height: 1.35;
-	background: linear-gradient(180deg, #f7f7f7 0%, #f3f3f3 100%);
+	background: #f7f7f7;
 	border: 1px solid #e4e4e4;
 	border-radius: 999px;
 }
 
-.post__content .me-bar {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.7rem;
+.post__content .me-contact {
 	margin: 0;
-	padding: 1.4rem 0 0.2rem;
-	border-top: 1px solid #e4e4e4;
+	color: rgb(70, 70, 70);
+	font-size: 1.5rem;
+	line-height: 1.6;
 }
 
-.theme--light .post__content .me-bar a {
-	display: inline-block;
-	max-width: 100%;
-	padding: 0.55rem 1.05rem;
-	color: rgb(55, 55, 55);
-	font-size: 1.35rem;
-	font-weight: 600;
-	letter-spacing: 0.01em;
-	line-height: 1.35;
-	background: #fff;
-	border: 1px solid #e1e1e1;
-	border-radius: 999px;
-	text-decoration: none;
-}
-
-.theme--light .post__content .me-bar a:hover {
-	color: rgb(35, 35, 35);
-	background: #fafafa;
-	border-color: #d0d0d0;
+.post__content .me-contact .me-kicker {
+	display: inline;
+	margin: 0 0.65rem 0 0;
 }
 
 .theme--light .post__content .me-lead a:focus-visible,
-.theme--light .post__content .me-bar a:focus-visible {
+.theme--light .post__content .me-contact a:focus-visible {
 	outline: 2px solid #bdbdbd;
 	outline-offset: 2px;
 }
 
-@media screen and (min-width: 720px) {
-	.post__content .me-cards {
-		grid-template-columns: 1fr 1fr;
-		gap: 1.6rem;
-	}
-}
-
 @media screen and (max-width: 720px) {
-	.post__content .me-intro h2 {
-		font-size: 2.3rem;
+	.post__content .me-lead {
+		font-size: 1.7rem;
+		padding-left: 1.2rem;
 	}
 
-	.post__content .me-lead,
-	.post__content .me-card p {
+	.post__content .me-prose p {
 		font-size: 1.55rem;
-	}
-
-	.post__content .me-card {
-		padding: 1.35rem 1.3rem 1.45rem;
 	}
 }
